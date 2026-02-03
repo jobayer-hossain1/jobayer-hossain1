@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there, I'm [Jobayer] 👋
 
-<!--
-**jobayer-hossain1/jobayer-hossain1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Front-End Developer | React & Next.js Specialist
 
-Here are some ideas to get you started:
+I'm a passionate front-end developer specializing in building modern, performant, and user-friendly web applications using React and Next.js. I love creating seamless user experiences and writing clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+
+**Core Technologies:**
+- ⚛️ React.js - Building interactive UIs with hooks and modern patterns
+- ▲ Next.js - Server-side rendering, static generation, and full-stack capabilities
+- 💎 TypeScript - Type-safe development for scalable applications
+- 🎨 Tailwind CSS - Utility-first styling for rapid UI development
+
+**Tools & Libraries:**
+- State Management: Redux Toolkit, Zustand, React Query
+- Styling: CSS Modules, Styled Components, SASS
+- Animation: Framer Motion, GSAP
+- Testing: Jest, React Testing Library, Playwright
+- Build Tools: Vite, Webpack, Turbopack
+- Version Control: Git, GitHub
+
+### 💼 What I Do
+
+- Build responsive and accessible web applications
+- Implement server-side rendering and static site generation with Next.js
+- Optimize web performance and Core Web Vitals
+- Create reusable component libraries and design systems
+- Integrate RESTful APIs and GraphQL
+- Write clean, well-documented, and testable code
+
+### 🌱 Currently Learning
+
+- Advanced Next.js features (Server Components, Server Actions)
+- Web performance optimization techniques
+- Advanced TypeScript patterns
+- Micro-frontend architectures
+
+### 📫 Let's Connect
+
+- LinkedIn: www.linkedin.com/in/jobayer2
+- Email: hossainjobayer402@gmail.com
+
+
+### 🎯 Featured Projects
+
+Check out my pinned repositories below to see some of my best work!
+
+---
